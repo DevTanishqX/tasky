@@ -16,10 +16,10 @@
   --danger-soft: #fef2f2;
   --high: #dc2626;
   --high-bg: #fee2e2;
-  --medium: #d97706;
-  --medium-bg: #fef3c7;
-  --low: #059669;
-  --low-bg: #d1fae5;
+  --medium: #eab308;
+  --medium-bg: #fef9c3;
+  --low: #2563eb;
+  --low-bg: #dbeafe;
   --radius: 10px;
   --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
   --shadow-lg: 0 20px 45px rgba(15, 23, 42, 0.2);
@@ -521,17 +521,17 @@ body {
 
 .badge-high {
   background: var(--high-bg);
-  color: var(--high);
+  color: #b91c1c;
 }
 
 .badge-medium {
   background: var(--medium-bg);
-  color: #b45309;
+  color: #854d0e;
 }
 
 .badge-low {
   background: var(--low-bg);
-  color: #047857;
+  color: #1d4ed8;
 }
 
 .badge-pending {

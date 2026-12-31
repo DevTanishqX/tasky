@@ -244,6 +244,7 @@
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'project-item-btn';
+      btn.setAttribute('aria-pressed', String(project.id === state.activeProjectId));
       if (project.id === state.activeProjectId) {
         btn.classList.add('active');
       }
@@ -499,6 +500,7 @@
     ticketForm.reset();
     ticketPriorityInput.value = 'Medium';
     clearTicketErrors();
+    newTicketBtn.focus();
   }
 
   // -----------------------------
@@ -599,12 +601,8 @@
       tickets: [],
     };
 
+    // Creating a project leaves the current workspace and its filters in place.
     state.projects.push(newProject);
-    state.activeProjectId = newProject.id;
-    ui.searchQuery = '';
-    ui.priorityFilter = 'All';
-    searchInput.value = '';
-    priorityFilterSelect.value = 'All';
 
     projectNameInput.value = '';
     projectError.textContent = '';
